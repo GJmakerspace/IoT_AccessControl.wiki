@@ -1,4 +1,5 @@
-[MQTT](http://mqtt.org/)\
-[Home Assistant](https://www.home-assistant.io/)\
-[Onion](https://onion.io/)\
+[MQTT](http://mqtt.org/)  
+[Home Assistant](https://www.home-assistant.io/)  
+[Onion](https://onion.io/)  
+[Mosquitto](https://mosquitto.org/)  
 [Raspberry Pi](https://www.raspberrypi.org/)
