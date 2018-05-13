@@ -1,6 +1,6 @@
 [MQTT](http://mqtt.org/) - is the messaging protocol we are using between our Onion micro-controllers and Linux Server.  
 
-[Onion](https://onion.io/) - Omegas are our current micro-controllers that will work with the door locks and RFID readers.  
+[Onion](https://onion.io/) - is our current micro-controllers that will work with the door locks and RFID readers.  
 
 [Mosquitto](https://mosquitto.org/) - is the MQTT message broker we will install on the Onion micro-controllers.  
 
